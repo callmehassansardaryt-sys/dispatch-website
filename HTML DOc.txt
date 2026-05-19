@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dispatch TaxiLi</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Dispatch TaxiLi</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#booking">Booking</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>Fast & Reliable Dispatch Services</h1>
+
+      <p>
+        Professional taxi, airport transfer, and private transportation
+        solutions available day and night.
+      </p>
+
+      <a href="#booking" class="btn">Book a Ride</a>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+
+    <h2>Our Services</h2>
+
+    <div class="service-grid">
+
+      <div class="card">
+        <h3>Taxi Dispatch</h3>
+        <p>Quick city rides with professional drivers and fast response times.</p>
+      </div>
+
+      <div class="card">
+        <h3>Airport Transfers</h3>
+        <p>Comfortable transportation to and from airports with scheduled pickups.</p>
+      </div>
+
+      <div class="card">
+        <h3>Private Rides</h3>
+        <p>Safe and premium transportation for individuals and families.</p>
+      </div>
+
+      <div class="card">
+        <h3>Business Travel</h3>
+        <p>Reliable transport solutions for meetings, events, and corporate travel.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about" id="about">
+
+    <div class="about-content">
+      <h2>Why Choose Dispatch TaxiLi?</h2>
+
+      <p>
+        We provide modern transportation services focused on safety,
+        comfort, punctuality, and customer satisfaction.
+      </p>
+
+      <p>
+        Our dispatch network operates efficiently to connect passengers
+        with reliable transportation whenever needed.
+      </p>
+    </div>
+
+  </section>
+
+  <section class="booking" id="booking">
+
+    <h2>Request Your Ride</h2>
+
+    <p>Call now to schedule transportation services.</p>
+
+    <div class="phone">
+      (281) 810-1341
+    </div>
+
+    <div class="email">
+      info@dispatcheservices.com
+    </div>
+
+    <a href="tel:+12818101341" class="btn">
+      Call Now
+    </a>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Dispatch TaxiLi. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
